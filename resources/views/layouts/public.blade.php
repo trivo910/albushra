@@ -63,6 +63,22 @@
             gtag('config', @json($__gaCode));
             gtag('config', 'AW-18521381824');
         </script>
+        <!-- Event snippet for Tag - Submit lead form Ad conversion page
+In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
+<script>
+function gtag_report_conversion(url) {
+  var callback = function () {
+    if (typeof(url) != 'undefined') {
+      window.location = url;
+    }
+  };
+  gtag('event', 'conversion', {
+      'send_to': 'AW-18521381824/q93TCOPQqqodEMC31_9E',
+      'event_callback': callback
+  });
+  return false;
+}
+</script>
     @endif
     <script nonce="{{ request()->attributes->get('cspNonce') }}">
         (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer',@json($__gtmCode));
