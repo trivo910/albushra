@@ -20,7 +20,7 @@ class StoreEnquiryRequest extends FormRequest
             'name' => ['required', 'string', 'max:255', 'regex:/^[^\r\n]+$/'],
             'email' => ['required', 'email:rfc', 'max:255', 'regex:/^[^\r\n]+$/'],
             'phone' => [
-                'nullable',
+                'required',
                 'string',
                 'max:50',
                 'regex:/^[^\r\n]*$/',
@@ -37,6 +37,13 @@ class StoreEnquiryRequest extends FormRequest
                 },
             ],
             'message' => ['nullable', 'string', 'max:2000'],
+        ];
+    }
+
+    public function messages(): array
+    {
+        return [
+            'phone.required' => 'Please enter your phone number.',
         ];
     }
 }

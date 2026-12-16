@@ -266,7 +266,7 @@
                             <input type="email" name="email" value="{{ old('email') }}" placeholder="Your Email*" required class="field-input-p">
                         </div>
                         <div>
-                            <input type="tel" name="phone" value="{{ old('phone') }}" placeholder="Phone Number" class="field-input-p">
+                            <input type="tel" name="phone" value="{{ old('phone') }}" placeholder="Phone Number *" required class="field-input-p">
                         </div>
                         <div>
                             <textarea name="message" rows="3" placeholder="Your Message" class="field-input-p">{{ old('message') }}</textarea>

@@ -28,14 +28,27 @@ class StoreEnquiryRequestTest extends TestCase
         }
     }
 
-    public function test_other_country_codes_and_optional_phone_numbers_are_accepted(): void
+    public function test_other_country_codes_are_accepted(): void
     {
         $phoneRule = (new StoreEnquiryRequest)->rules()['phone'];
 
-        foreach (['+91 98765 43210', '+44 20 7946 0958', null, ''] as $phone) {
+        foreach (['+91 98765 43210', '+44 20 7946 0958'] as $phone) {
             $validator = Validator::make(['phone' => $phone], ['phone' => $phoneRule]);
 
             $this->assertFalse($validator->fails(), "Expected ".var_export($phone, true)." to be accepted.");
         }
+    }
+
+    public function test_empty_phone_numbers_are_rejected_with_a_clear_message(): void
+    {
+        $request = new StoreEnquiryRequest;
+        $validator = Validator::make(
+            ['phone' => ''],
+            ['phone' => $request->rules()['phone']],
+            $request->messages(),
+        );
+
+        $this->assertTrue($validator->fails());
+        $this->assertSame('Please enter your phone number.', $validator->errors()->first('phone'));
     }
 }
