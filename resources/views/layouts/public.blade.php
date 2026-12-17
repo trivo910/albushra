@@ -3,6 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/png" href="{{ asset('storage/home/favicon.png') }}">
     @include('partials.seo')
     @if (config('services.recaptcha.enabled') && config('services.recaptcha.site_key'))
         <script src="https://www.google.com/recaptcha/api.js?render={{ urlencode(config('services.recaptcha.site_key')) }}" async defer></script>
