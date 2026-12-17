@@ -1,4 +1,4 @@
-﻿@extends('layouts.public')
+@extends('layouts.public')
 
 @section('content')
 @php
@@ -464,6 +464,7 @@ $settings = \App\Models\Setting::current();
 @endsection
 
 
+@push('head')
 <style>
     /* ================================
    HOME INTRO SECTION
@@ -2106,3 +2107,4 @@ $settings = \App\Models\Setting::current();
 }
 
 </style>
+@endpush

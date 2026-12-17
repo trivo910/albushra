@@ -2,6 +2,7 @@
 
 @php
     $seoTitle = 'Reset Password | '.(\App\Models\Setting::current()->site_name ?? config('app.name'));
+    $seoDescription = 'Choose a new password to restore access to your Al Bushra account.';
 @endphp
 
 @section('content')

@@ -477,6 +477,7 @@
 
 @endsection
 
+@push('head')
 <style>
 /* =========================================
    ABOUT US INTRO
@@ -1556,3 +1557,4 @@
 
 
 </style>
+@endpush

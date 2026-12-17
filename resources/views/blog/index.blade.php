@@ -43,6 +43,7 @@
     </section>
 @endsection
 
+@push('head')
 <style>
 
     .blog-info-title {
@@ -59,3 +60,4 @@
     }
 
 </style>
+@endpush

@@ -296,6 +296,7 @@
     </section>
 @endsection
 
+@push('head')
 <style>
     /* =========================================
    CONTACT INFORMATION
@@ -1020,3 +1021,4 @@
 }
 
 </style>
+@endpush

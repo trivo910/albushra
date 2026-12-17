@@ -2,6 +2,7 @@
 
 @php
     $seoTitle = 'Forgot Password | '.(\App\Models\Setting::current()->site_name ?? config('app.name'));
+    $seoDescription = 'Request a secure password reset link for your Al Bushra account.';
 @endphp
 
 @section('content')

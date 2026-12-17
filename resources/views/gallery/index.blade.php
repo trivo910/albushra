@@ -40,6 +40,7 @@
     </section>
 @endsection
 
+@push('head')
 <style>
     .gallery-info-title {
         font-family: "Poppins", Sans-serif;
@@ -54,3 +55,4 @@
         padding-top: 50px;
     }
 </style>
+@endpush

@@ -2,6 +2,7 @@
 
 @php
     $seoTitle = 'Login | '.(\App\Models\Setting::current()->site_name ?? config('app.name'));
+    $seoDescription = 'Sign in to your Al Bushra account to manage your Hajj and Umrah bookings and travel services.';
 @endphp
 
 @section('content')

@@ -43,6 +43,7 @@
     </section>
 @endsection
 
+@push('head')
 <style>
     .packages-info-title {
         font-family: "Poppins", Sans-serif;
@@ -57,3 +58,4 @@
         padding-top: 50px;
     }
 </style>
+@endpush

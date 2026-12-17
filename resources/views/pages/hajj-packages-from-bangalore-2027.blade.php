@@ -334,6 +334,7 @@
 
 @endsection
 
+@push('head')
 <style>
     /* =========================================
    HAJJ PACKAGE BANNER
@@ -1176,7 +1177,9 @@
 
 
 </style>
+@endpush
 
+@push('scripts')
 <script>
 document.addEventListener('DOMContentLoaded', function () {
 
@@ -1204,3 +1207,4 @@ document.addEventListener('DOMContentLoaded', function () {
 
 });
 </script>
+@endpush

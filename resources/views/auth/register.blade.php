@@ -2,6 +2,7 @@
 
 @php
     $seoTitle = 'Sign Up | '.(\App\Models\Setting::current()->site_name ?? config('app.name'));
+    $seoDescription = 'Create an Al Bushra account to manage bookings and access Hajj and Umrah travel services.';
 @endphp
 
 @section('content')

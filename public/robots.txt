@@ -6,4 +6,4 @@ Sitemap: https://albushratnt.in/sitemap.xml
 
 Disallow:/public/
 
-Disallow:/wa.me/
+Disallow: wa.me/
