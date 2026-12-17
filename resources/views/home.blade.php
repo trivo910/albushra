@@ -81,7 +81,7 @@ $settings = \App\Models\Setting::current();
         <section class="py-16 sm:py-20">
             <div class="container-p max-w-3xl text-center mx-auto">
                 <p class="eyebrow">Welcome To Al Bushra</p>
-                <h2 class="section-title">Our Hajj And Umrah Packages Are The Perfect Choice</h2>
+                <h1 class="section-title">Our Hajj And Umrah Packages Are The Perfect Choice</h1>
                 <p class="text-base leading-relaxed">
                     Al Bushra Tours &amp; Travels — your trusted companion on the most sacred journeys of your life. We are honored to
                     assist you in performing Hajj and Umrah with complete peace of mind, comfort, and faith. Every journey is handled
